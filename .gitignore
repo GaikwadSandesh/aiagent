@@ -1,0 +1,41 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+*.so
+
+# Packaging/build outputs
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.env
+
+# Test/coverage outputs
+.pytest_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+*.cover
+*.py,cover
+
+# Type checker / linter caches
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.hypothesis/
+.cache/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
